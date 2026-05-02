@@ -2,7 +2,7 @@
 - 👀 I’m interested in ...python
 - 🌱 I’m currently learning ...python
 - 💞️ I’m looking to collaborate on ...anyone that can help me in developing
-- 📫 How to reach me ...oluwaseun@oluwaseunoladeji.com/
+- 📫 How to reach me ...hello@oluwaseunoladeji.com/
 
 <!---
 oladseun/oladseun is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
